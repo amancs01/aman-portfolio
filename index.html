@@ -560,7 +560,7 @@
             </div>
             <div>
               <span class="contact-label">LinkedIn</span>
-              <a href="https://linkedin.com/" target="_blank" class="contact-value">linkedin.com/in/aman-singh</a>
+              <a href="https://www.linkedin.com/in/aman-singh-019981389/" target="_blank" class="contact-value">linkedin.com/in/aman-singh-019981389/</a>
             </div>
           </div>
 
@@ -570,52 +570,90 @@
             </div>
             <div>
               <span class="contact-label">GitHub</span>
-              <a href="https://github.com/" target="_blank" class="contact-value">github.com/aman-singh</a>
+              <a href="https://github.com/amancs01" target="_blank" class="contact-value">github.com/amancs01</a> 
             </div>
           </div>
         </div>
 
         <!-- Contact Form -->
         <div class="contact-form-wrap glass-card reveal delay-2">
-          <h3 class="form-title">Send a message</h3>
-          <!-- Note: This is a UI-only form. Connect a service like Formspree or EmailJS to make it functional. -->
-          <div class="contact-form" id="contactForm">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="name">Your name</label>
-                <input type="text" id="name" name="name" placeholder="Jane Smith" autocomplete="off" />
-              </div>
-              <div class="form-group">
-                <label for="email">Your email</label>
-                <input type="email" id="email" name="email" placeholder="jane@company.com" />
-              </div>
-            </div>
+          
+          <form 
+          class="contact-form" 
+          id="contactForm"
+          action="https://formspree.io/f/mdabybze" 
+          method="POST"
+          >
+          <div class="form-row">
             <div class="form-group">
-              <label for="subject">Subject</label>
-              <input type="text" id="subject" name="subject" placeholder="Internship opportunity at..." />
+              <label for="name">Your name</label>
+              <input 
+              type="text" 
+              id="name" 
+              name="name" 
+              placeholder="Jane Smith" 
+              autocomplete="off" 
+              required
+              />
             </div>
+            
             <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="5" placeholder="Hi Aman, we're looking for..."></textarea>
+              <label for="email">Your email</label>
+              <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              placeholder="jane@company.com" 
+              required
+              />
             </div>
-            <button type="button" class="btn btn-primary full-width" id="submitBtn" onclick="handleFormSubmit()">
-              Send Message
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-            </button>
-            <p class="form-note">
-              * This form is a UI demo. Connect <a href="https://formspree.io" target="_blank">Formspree</a> or <a href="https://www.emailjs.com" target="_blank">EmailJS</a> to make it functional.
-            </p>
           </div>
-          <div class="form-success" id="formSuccess" style="display:none;">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-            <h4>Message sent!</h4>
-            <p>Thanks for reaching out. I'll get back to you soon.</p>
+          
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input 
+            type="text" 
+            id="subject" 
+            name="subject" 
+            placeholder="Internship opportunity at..." 
+            required
+            />
           </div>
+          
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea 
+            id="message" 
+            name="message" 
+            rows="5" 
+            placeholder="Hi Aman, we're looking for..."
+            required
+            ></textarea>
+          </div>
+          
+          <button type="submit" class="btn btn-primary full-width" id="submitBtn">
+            Send Message
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13"/>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+            </svg>
+          </button>
+        </form>
+        
+        <div class="form-success" id="formSuccess" style="display:none;">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14.01 9 11.01"/>
+          </svg>
+          <h4>Message sent!</h4>
+          <p>Thanks for reaching out. I'll get back to you soon.</p>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
+<h3 class="form-title">Send a message</h3>
 
   <!-- ============================================================
        FOOTER
@@ -630,10 +668,10 @@
           Designed &amp; built by Aman Singh · Kathmandu, Nepal · <span id="footerYear"></span>
         </p>
         <div class="footer-links">
-          <a href="https://github.com/" target="_blank" aria-label="GitHub">
+          <a href="https://github.com/amancs01" target="_blank" aria-label="GitHub">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
           </a>
-          <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn">
+          <a href="https://www.linkedin.com/in/aman-singh-019981389/" target="_blank" aria-label="LinkedIn">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
           </a>
           <a href="mailto:singhaman5467@gmail.com" aria-label="Email">
